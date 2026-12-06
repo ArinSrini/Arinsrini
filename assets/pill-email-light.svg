@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="34" viewBox="0 0 103 34" role="img" aria-label="Email">
+<title>Email</title>
+<style>
+  .sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+  .mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+  @keyframes flow{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+  @keyframes breathe{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.9;transform:scale(1.35)}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+  .pulse{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:10 190;animation:flow 3.6s linear infinite}
+  .ring{transform-box:fill-box;transform-origin:center;animation:breathe 3.2s ease-in-out infinite}
+  .live{animation:blink 2.4s ease-in-out infinite}
+  @media (prefers-reduced-motion: reduce){.pulse,.ring,.live{animation:none}.pulse{stroke-dasharray:none;opacity:.0}}
+</style>
+<defs>
+  <linearGradient id="accg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F5FD0"/><stop offset="1" stop-color="#0E9384"/></linearGradient>
+  <linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F8FA"/></linearGradient>
+  <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55"><stop offset="0" stop-color="#2F5FD0" stop-opacity="0.10"/><stop offset="1" stop-color="#2F5FD0" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#D8DEE4"/></pattern>
+  <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0"><stop offset="0.35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="dotmask"><rect width="103" height="34" fill="url(#fadeR)"/></mask>
+</defs>
+<rect x="0.5" y="0.5" width="102" height="33" rx="16.5" fill="#F6F8FA" stroke="#C9D1D9"/>
+<g transform="translate(14 9)"><rect x="1" y="3" width="14" height="10" rx="2" fill="none" stroke="#2F5FD0" stroke-width="1.5"/><path d="m2 4.5 6 4.5 6-4.5" fill="none" stroke="#2F5FD0" stroke-width="1.5" stroke-linejoin="round"/></g>
+<text x="38" y="21.5" class="sans" font-size="13" font-weight="500" fill="#1F2328">Email</text>
+<path d="M79 13.5h6v6M85 13.5l-6.5 6.5" stroke="#59636E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+</svg>

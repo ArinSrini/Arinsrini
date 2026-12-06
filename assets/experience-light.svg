@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="877" viewBox="0 0 1000 877" role="img" aria-label="Experience: Thorogood (Data &amp; AI Consultant), TVS Electronics, Bosch Global Software Technologies; B.Tech CS at VIT Chennai.">
+<title>Experience: Thorogood (Data &amp; AI Consultant), TVS Electronics, Bosch Global Software Technologies; B.Tech CS at VIT Chennai.</title>
+<style>
+  .sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+  .mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+  @keyframes flow{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+  @keyframes breathe{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.9;transform:scale(1.35)}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+  .pulse{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:10 190;animation:flow 3.6s linear infinite}
+  .ring{transform-box:fill-box;transform-origin:center;animation:breathe 3.2s ease-in-out infinite}
+  .live{animation:blink 2.4s ease-in-out infinite}
+  @media (prefers-reduced-motion: reduce){.pulse,.ring,.live{animation:none}.pulse{stroke-dasharray:none;opacity:.0}}
+</style>
+<defs>
+  <linearGradient id="accg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F5FD0"/><stop offset="1" stop-color="#0E9384"/></linearGradient>
+  <linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F8FA"/></linearGradient>
+  <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55"><stop offset="0" stop-color="#2F5FD0" stop-opacity="0.10"/><stop offset="1" stop-color="#2F5FD0" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#D8DEE4"/></pattern>
+  <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0"><stop offset="0.35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="dotmask"><rect width="1000" height="877" fill="url(#fadeR)"/></mask>
+</defs>
+<rect x="0.5" y="0.5" width="999" height="876" rx="14" fill="url(#bgg)" stroke="#D8DEE4"/>
+<line x1="222" y1="48" x2="222" y2="833" stroke="#C9D1D9" stroke-width="1.5"/>
+<line x1="222" y1="48" x2="222" y2="833" pathLength="100" class="pulse" stroke="url(#accg)" style="animation-duration:6s"/>
+<text x="48" y="64" class="mono" font-size="12.5" fill="#59636E">Jul 2025 — now</text>
+<circle class="ring" cx="222" cy="60" r="10" fill="none" stroke="#0E9384" stroke-width="1.2"/>
+<circle cx="222" cy="60" r="5.5" fill="url(#accg)"/>
+<text x="254" y="66" class="sans" font-size="17" font-weight="600" fill="#1F2328">Data &amp; AI Consultant</text>
+<text x="254" y="89" class="sans" font-size="13.5" fill="#2F5FD0">Thorogood · Bengaluru</text>
+<text x="254" y="110" class="sans" font-size="14" fill="#59636E">Architected an agentic AI supply-chain intelligence platform: LLM reasoning, vector embeddings</text>
+<text x="254" y="131" class="sans" font-size="14" fill="#59636E">and semantic search across multi-regional sources, with autonomous decompose → retrieve →</text>
+<text x="254" y="152" class="sans" font-size="14" fill="#59636E">synthesise → report workflows. Led BI consolidation and KPI standardisation in Power BI.</text>
+<rect x="254" y="164" width="188.4" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="264" y="179.9" class="mono" font-size="11.5" fill="#1F2328">Passion Award · Nov 2026</text>
+<rect x="450.36" y="164" width="286.6" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="460.36" y="179.9" class="mono" font-size="11.5" fill="#1F2328">Star Awards · Aug &amp; Oct 2025, Mar 2026</text>
+<rect x="744.9300000000001" y="164" width="160.3" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="754.9300000000001" y="179.9" class="mono" font-size="11.5" fill="#1F2328">73% faster reporting</text>
+<rect x="254" y="196" width="146.3" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="264" y="211.9" class="mono" font-size="11.5" fill="#1F2328">53 → 23 dashboards</text>
+<text x="48" y="269" class="mono" font-size="12.5" fill="#59636E">Dec 2024 — Jun 2025</text>
+<circle cx="222" cy="265" r="5" fill="#F6F8FA" stroke="#2F5FD0" stroke-width="1.6"/>
+<text x="254" y="271" class="sans" font-size="17" font-weight="600" fill="#1F2328">Data &amp; AI Consultant · Intern</text>
+<text x="254" y="294" class="sans" font-size="13.5" fill="#2F5FD0">Thorogood · Bengaluru</text>
+<text x="254" y="315" class="sans" font-size="14" fill="#59636E">Joined on an internship with a full-time offer; data engineering, semantic models and analytics for</text>
+<text x="254" y="336" class="sans" font-size="14" fill="#59636E">supply-chain, cost-to-serve and forecasting.</text>
+<rect x="254" y="348" width="167.3" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="264" y="363.9" class="mono" font-size="11.5" fill="#1F2328">Star Award · May 2025</text>
+<rect x="429.315" y="348" width="174.3" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="439.315" y="363.9" class="mono" font-size="11.5" fill="#1F2328">Converted to full-time</text>
+<text x="48" y="421" class="mono" font-size="12.5" fill="#59636E">Jan — Jul 2024</text>
+<circle cx="222" cy="417" r="5" fill="#F6F8FA" stroke="#2F5FD0" stroke-width="1.6"/>
+<text x="254" y="423" class="sans" font-size="17" font-weight="600" fill="#1F2328">Product Development Intern</text>
+<text x="254" y="446" class="sans" font-size="13.5" fill="#2F5FD0">TVS Electronics · Chennai</text>
+<text x="254" y="467" class="sans" font-size="14" fill="#59636E">Built features for the TVS-E Meal food billing and payments app (Android, Kotlin), simplifying core</text>
+<text x="254" y="488" class="sans" font-size="14" fill="#59636E">billing workflows for restaurant staff.</text>
+<rect x="254" y="500" width="244.5" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="264" y="515.9" class="mono" font-size="11.5" fill="#1F2328">28% fewer steps in billing flows</text>
+<text x="48" y="573" class="mono" font-size="12.5" fill="#59636E">Oct — Dec 2023</text>
+<circle cx="222" cy="569" r="5" fill="#F6F8FA" stroke="#2F5FD0" stroke-width="1.6"/>
+<text x="254" y="575" class="sans" font-size="17" font-weight="600" fill="#1F2328">Digital Twin Intern</text>
+<text x="254" y="598" class="sans" font-size="13.5" fill="#2F5FD0">Bosch Global Software Technologies · Bengaluru</text>
+<text x="254" y="619" class="sans" font-size="14" fill="#59636E">Machine-learning anomaly detection on blower and oil-pressure data, surfacing plant-monitoring</text>
+<text x="254" y="640" class="sans" font-size="14" fill="#59636E">insights to operators on a digital-twin dashboard.</text>
+<rect x="254" y="652" width="139.3" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="264" y="667.9" class="mono" font-size="11.5" fill="#1F2328">Anomaly detection</text>
+<rect x="401.255" y="652" width="153.3" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="411.255" y="667.9" class="mono" font-size="11.5" fill="#1F2328">Digital twin · IAPM</text>
+<text x="48" y="725" class="mono" font-size="12.5" fill="#59636E">2021 — 2025</text>
+<circle cx="222" cy="721" r="5" fill="#F6F8FA" stroke="#2F5FD0" stroke-width="1.6"/>
+<text x="254" y="727" class="sans" font-size="17" font-weight="600" fill="#1F2328">B.Tech, Computer Science</text>
+<text x="254" y="750" class="sans" font-size="13.5" fill="#2F5FD0">Vellore Institute of Technology · Chennai</text>
+<text x="254" y="771" class="sans" font-size="14" fill="#59636E">Two IEEE publications with faculty. Microsoft Learn Student Ambassador (Alpha), Tech Lead of the</text>
+<text x="254" y="792" class="sans" font-size="14" fill="#59636E">Zero Bugs Club, Microsoft Innovations Club.</text>
+<rect x="254" y="804" width="118.2" height="23.5" rx="11.75" fill="#F6F8FA" stroke="#C9D1D9"/><text x="264" y="819.9" class="mono" font-size="11.5" fill="#1F2328">CGPA 9.17 / 10</text>
+</svg>
