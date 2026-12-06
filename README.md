@@ -20,7 +20,7 @@ I graduated from **Vellore Institute of Technology, India** with a B.Tech in Com
   <img src="assets/experience-light.svg" width="100%" alt="Experience: Data & AI Consultant, Thorogood Associates (Jul 2025 – present); Data & AI Consultant Intern, Thorogood Associates (Dec 2024 – Jun 2025); Product Development Intern, TVS Electronics (Jan – Jul 2024); Digital Twin Intern, Bosch Global Software Technologies (Oct – Dec 2023).">
 </picture>
 
-### Academic history
+### Academic History
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/academic-dark.svg">
@@ -29,38 +29,26 @@ I graduated from **Vellore Institute of Technology, India** with a B.Tech in Com
 
 ### Publications
 
-<p>
-  <a href="https://doi.org/10.1109/ICSCSS64956.2025.11501030"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-recsys-dark.svg"><img src="assets/pub-recsys-light.svg" width="49%" alt="Enhancing Movie Recommendations: A Comparative Study of Filtering Techniques. IEEE ICSCSS 2025."></picture></a>
-  <a href="https://doi.org/10.1109/IEEECONF64992.2025.10962946"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-bwka-dark.svg"><img src="assets/pub-bwka-light.svg" width="49%" alt="Comparative Analysis of the Black-winged Kite Algorithm with Ant Lion and Grey Wolf Optimizers. IEEE AI-Driven Smart Healthcare for Society 5.0, 2025."></picture></a>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-icem-dark.svg"><img src="assets/pub-icem-light.svg" width="49%" alt="Improving Modern Warfare using Autonomous Manoeuvring of Combat Vehicles. ICEM 2024 (ESTCON 2024), accepted."></picture>
-  <a href="https://scholar.google.com/citations?user=fdA72MQAAAAJ&hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-scholar-dark.svg"><img src="assets/pub-scholar-light.svg" width="49%" alt="Google Scholar profile: all publications and citations."></picture></a>
-</p>
+<p><a href="https://doi.org/10.1109/ICSCSS64956.2025.11501030"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-recsys-dark.svg"><img src="assets/pub-recsys-light.svg" width="100%" alt="Enhancing Movie Recommendations: A Comparative Study of Filtering Techniques. Srinivasan Arindham, Narayanan Anirudh, Christopher Colombus C. IEEE ICSCSS 2025."></picture></a></p>
+<p><a href="https://doi.org/10.1109/IEEECONF64992.2025.10962946"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-bwka-dark.svg"><img src="assets/pub-bwka-light.svg" width="100%" alt="Comparative Analysis of the Black-winged Kite Algorithm (BWKA) with Ant Lion Optimizer and Grey Wolf Optimizer using Benchmark Functions for Global Optimization. Narayanan Ganesh, Aravind Shankar R, Srinivasan Arindham, Arvind Venkat Ramanan. IEEE AI-Driven Smart Healthcare for Society 5.0, 2025."></picture></a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-icem-dark.svg"><img src="assets/pub-icem-light.svg" width="100%" alt="Improving Modern Warfare using Autonomous Manoeuvring of Combat Vehicles. International Conference on E-Mobility (ICEM 2024, ESTCON 2024), accepted."></picture></p>
 
-### Selected work
+### Selected Work
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-supplychain-dark.svg"><img src="assets/card-supplychain-light.svg" width="49%" alt="Agentic Supply-Chain Intelligence — industry work at Thorogood (proprietary)."></picture>
   <a href="https://github.com/ArinSrini/Voice-Scrambler-for-Secure-Communication"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-voice-dark.svg"><img src="assets/card-voice-light.svg" width="49%" alt="Voice Scrambler — end-to-end encrypted voice with BFV homomorphic encryption; an untrusted relay can amplify and mix calls it cannot hear."></picture></a>
-</p>
-<p>
   <a href="https://github.com/ArinSrini/High-Quality-Image-Restoration-Following-Human-Instructions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-instructir-dark.svg"><img src="assets/card-instructir-light.svg" width="49%" alt="Instruction-Guided Image Restoration — reproduction and stress-test of InstructIR (ECCV 2024) on our own photos."></picture></a>
-  <a href="https://doi.org/10.1109/ICSCSS64956.2025.11501030"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-recsys-dark.svg"><img src="assets/card-recsys-light.svg" width="49%" alt="Hybrid Movie Recommendation — IEEE ICSCSS 2025 paper."></picture></a>
 </p>
 <p>
   <a href="https://github.com/Navi2329/STREET-DOMINATORS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-street-dark.svg"><img src="assets/card-street-light.svg" width="49%" alt="Street Dominators — two-player PyGame fighting game, Bay Area Hacks 2023 team project."></picture></a>
-  <a href="https://github.com/shriman-007/Blockchain-based-certificate-validation-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-blockchain-dark.svg"><img src="assets/card-blockchain-light.svg" width="49%" alt="Certificate Validation on Ethereum — team project built on an open-source design by S. Kadam."></picture></a>
+  <a href="https://github.com/shriman-007/Blockchain-based-certificate-validation-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-blockchain-dark.svg"><img src="assets/card-blockchain-light.svg" width="49%" alt="Certificate Validation on Ethereum — blockchain-based solution for generating and verifying digital certificates."></picture></a>
 </p>
 
-### Certifications & recognition
+### Certifications & Recognition
 
-<a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg">
-  <img src="assets/recognition-light.svg" width="100%" alt="Certifications and recognition: Databricks Certified Generative AI Engineer Associate (2025); Microsoft Azure AI Fundamentals (2023); HackerRank SQL (Advanced) (2023); Cisco Introduction to Packet Tracer (2023); Thorogood Passion Award 2026 and Star Award 2025, 2026; Microsoft Learn Student Ambassador, Alpha (2023–24). Links to LinkedIn certifications.">
-</picture></a>
+<p><a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg"><img src="assets/recognition-light.svg" width="100%" alt="Certifications and recognition: Databricks Certified Generative AI Engineer Associate (2025); Microsoft Azure AI Fundamentals (2023); HackerRank SQL (Advanced) (2023); Cisco Introduction to Packet Tracer (2023); Thorogood Passion Award 2026 and Star Award 2025, 2026; Microsoft Learn Student Ambassador, Alpha (2023–24)."></picture></a></p>
 
-### Tech stack
+### Tech Stack
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/techstack-dark.svg">
