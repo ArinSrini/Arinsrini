@@ -46,7 +46,14 @@ I graduated from **Vellore Institute of Technology, India** with a B.Tech in Com
 
 ### Certifications & Recognition
 
-<p><a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg"><img src="assets/recognition-light.svg" width="100%" alt="Certifications and recognition: Databricks Certified Generative AI Engineer Associate (2025); Microsoft Azure AI Fundamentals (2023); HackerRank SQL (Advanced) (2023); Cisco Introduction to Packet Tracer (2023); Thorogood Passion Award 2026 and Star Award 2025, 2026; Microsoft Learn Student Ambassador, Alpha (2023–24)."></picture></a></p>
+<p>
+<a href="https://www.linkedin.com/in/arindhamsrinivasan/details/experience/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recog-1-dark.svg"><img src="assets/recog-1-light.svg" width="32.5%" alt="Thorogood Associates: Passion Award 2026, Star Award 2025, 2026"></picture></a>
+<a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recog-2-dark.svg"><img src="assets/recog-2-light.svg" width="32.5%" alt="Databricks: Certified Generative AI Engineer Associate (2025)"></picture></a>
+<a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recog-3-dark.svg"><img src="assets/recog-3-light.svg" width="32.5%" alt="Microsoft: Azure AI Fundamentals, AI-900 (2023)"></picture></a>
+<a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recog-4-dark.svg"><img src="assets/recog-4-light.svg" width="32.5%" alt="HackerRank: SQL (Advanced) Certificate (2023)"></picture></a>
+<a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recog-5-dark.svg"><img src="assets/recog-5-light.svg" width="32.5%" alt="Cisco: Introduction to Packet Tracer (2023)"></picture></a>
+<a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recog-6-dark.svg"><img src="assets/recog-6-light.svg" width="32.5%" alt="Microsoft: Learn Student Ambassador, Alpha (2023–24)"></picture></a>
+</p>
 
 ### Tech Stack
 
