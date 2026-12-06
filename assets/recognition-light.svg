@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="254" viewBox="0 0 1000 254" role="img" aria-label="Certifications and recognition: THOROGOOD Passion Award · the company&#x27;s highest honour (Nov 2026); THOROGOOD Star Award ×4 · May, Aug, Oct 2025 · Mar 2026 (2025–26); DATABRICKS Certified Generative AI Engineer Associate (2025); MICROSOFT Azure AI Fundamentals (2023); MICROSOFT Learn Student Ambassador · Alpha (2023–24); HACKERRANK SQL (Advanced) Certificate (2023)">
-<title>Certifications and recognition: THOROGOOD Passion Award · the company&#x27;s highest honour (Nov 2026); THOROGOOD Star Award ×4 · May, Aug, Oct 2025 · Mar 2026 (2025–26); DATABRICKS Certified Generative AI Engineer Associate (2025); MICROSOFT Azure AI Fundamentals (2023); MICROSOFT Learn Student Ambassador · Alpha (2023–24); HACKERRANK SQL (Advanced) Certificate (2023)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="254" viewBox="0 0 1000 254" role="img" aria-label="Certifications and recognition: DATABRICKS Certified Generative AI Engineer Associate (2025); MICROSOFT Azure AI Fundamentals (AI-900) (2023); HACKERRANK SQL (Advanced) Certificate (2023); CISCO Introduction to Packet Tracer (2023); THOROGOOD Passion Award 2026 · Star Award 2025, 2026 (2025–26); MICROSOFT Learn Student Ambassador · Alpha (2023–24)">
+<title>Certifications and recognition: DATABRICKS Certified Generative AI Engineer Associate (2025); MICROSOFT Azure AI Fundamentals (AI-900) (2023); HACKERRANK SQL (Advanced) Certificate (2023); CISCO Introduction to Packet Tracer (2023); THOROGOOD Passion Award 2026 · Star Award 2025, 2026 (2025–26); MICROSOFT Learn Student Ambassador · Alpha (2023–24)</title>
 <style>
   .sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif}
   .mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
@@ -21,30 +21,29 @@
 </defs>
 <rect x="0.5" y="0.5" width="999" height="253" rx="14" fill="url(#bgg)" stroke="#D8DEE4"/>
 <rect x="28.0" y="28" width="305.3" height="92" rx="10" fill="#F6F8FA" stroke="#D8DEE4"/>
-<text x="46.0" y="56" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">THOROGOOD</text>
-<text x="315.3" y="56" text-anchor="end" class="mono" font-size="11" fill="#59636E">Nov 2026</text>
-<text x="46.0" y="82" class="sans" font-size="15" font-weight="600" fill="#1F2328">Passion Award · the company&#x27;s</text>
-<text x="46.0" y="102" class="sans" font-size="15" font-weight="600" fill="#1F2328">highest honour</text>
+<text x="46.0" y="56" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">DATABRICKS</text>
+<text x="315.3" y="56" text-anchor="end" class="mono" font-size="11" fill="#59636E">2025</text>
+<text x="46.0" y="82" class="sans" font-size="15" font-weight="600" fill="#1F2328">Certified Generative AI Engineer</text>
+<text x="46.0" y="102" class="sans" font-size="15" font-weight="600" fill="#1F2328">Associate</text>
 <rect x="347.3333333333333" y="28" width="305.3" height="92" rx="10" fill="#F6F8FA" stroke="#D8DEE4"/>
-<text x="365.3333333333333" y="56" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">THOROGOOD</text>
-<text x="634.7" y="56" text-anchor="end" class="mono" font-size="11" fill="#59636E">2025–26</text>
-<text x="365.3333333333333" y="82" class="sans" font-size="15" font-weight="600" fill="#1F2328">Star Award ×4 · May, Aug, Oct</text>
-<text x="365.3333333333333" y="102" class="sans" font-size="15" font-weight="600" fill="#1F2328">2025 · Mar 2026</text>
+<text x="365.3333333333333" y="56" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">MICROSOFT</text>
+<text x="634.7" y="56" text-anchor="end" class="mono" font-size="11" fill="#59636E">2023</text>
+<text x="365.3333333333333" y="82" class="sans" font-size="15" font-weight="600" fill="#1F2328">Azure AI Fundamentals (AI-900)</text>
 <rect x="666.6666666666666" y="28" width="305.3" height="92" rx="10" fill="#F6F8FA" stroke="#D8DEE4"/>
-<text x="684.6666666666666" y="56" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">DATABRICKS</text>
-<text x="954.0" y="56" text-anchor="end" class="mono" font-size="11" fill="#59636E">2025</text>
-<text x="684.6666666666666" y="82" class="sans" font-size="15" font-weight="600" fill="#1F2328">Certified Generative AI Engineer</text>
-<text x="684.6666666666666" y="102" class="sans" font-size="15" font-weight="600" fill="#1F2328">Associate</text>
+<text x="684.6666666666666" y="56" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">HACKERRANK</text>
+<text x="954.0" y="56" text-anchor="end" class="mono" font-size="11" fill="#59636E">2023</text>
+<text x="684.6666666666666" y="82" class="sans" font-size="15" font-weight="600" fill="#1F2328">SQL (Advanced) Certificate</text>
 <rect x="28.0" y="134" width="305.3" height="92" rx="10" fill="#F6F8FA" stroke="#D8DEE4"/>
-<text x="46.0" y="162" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">MICROSOFT</text>
+<text x="46.0" y="162" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">CISCO</text>
 <text x="315.3" y="162" text-anchor="end" class="mono" font-size="11" fill="#59636E">2023</text>
-<text x="46.0" y="188" class="sans" font-size="15" font-weight="600" fill="#1F2328">Azure AI Fundamentals</text>
+<text x="46.0" y="188" class="sans" font-size="15" font-weight="600" fill="#1F2328">Introduction to Packet Tracer</text>
 <rect x="347.3333333333333" y="134" width="305.3" height="92" rx="10" fill="#F6F8FA" stroke="#D8DEE4"/>
-<text x="365.3333333333333" y="162" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">MICROSOFT</text>
-<text x="634.7" y="162" text-anchor="end" class="mono" font-size="11" fill="#59636E">2023–24</text>
-<text x="365.3333333333333" y="188" class="sans" font-size="15" font-weight="600" fill="#1F2328">Learn Student Ambassador · Alpha</text>
+<text x="365.3333333333333" y="162" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">THOROGOOD</text>
+<text x="634.7" y="162" text-anchor="end" class="mono" font-size="11" fill="#59636E">2025–26</text>
+<text x="365.3333333333333" y="188" class="sans" font-size="15" font-weight="600" fill="#1F2328">Passion Award 2026 · Star Award</text>
+<text x="365.3333333333333" y="208" class="sans" font-size="15" font-weight="600" fill="#1F2328">2025, 2026</text>
 <rect x="666.6666666666666" y="134" width="305.3" height="92" rx="10" fill="#F6F8FA" stroke="#D8DEE4"/>
-<text x="684.6666666666666" y="162" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">HACKERRANK</text>
-<text x="954.0" y="162" text-anchor="end" class="mono" font-size="11" fill="#59636E">2023</text>
-<text x="684.6666666666666" y="188" class="sans" font-size="15" font-weight="600" fill="#1F2328">SQL (Advanced) Certificate</text>
+<text x="684.6666666666666" y="162" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">MICROSOFT</text>
+<text x="954.0" y="162" text-anchor="end" class="mono" font-size="11" fill="#59636E">2023–24</text>
+<text x="684.6666666666666" y="188" class="sans" font-size="15" font-weight="600" fill="#1F2328">Learn Student Ambassador · Alpha</text>
 </svg>

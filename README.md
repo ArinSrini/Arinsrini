@@ -9,29 +9,34 @@
   <a href="mailto:arinsrini28@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-email-dark.svg"><img src="assets/pill-email-light.svg" height="34" alt="Email"></picture></a>
 </p>
 
-I'm a **Data & AI Consultant at [Thorogood](https://www.thorogood.com/)**, where I design agentic LLM systems that let global supply-chain teams question fragmented, multi-regional data in plain language and get business-ready answers back. I studied Computer Science at **VIT Chennai** (CGPA 9.17/10), published two IEEE papers with my professors, and interned at Bosch and TVS Electronics. I'm applying to MS programs in Computer Science for **Fall 2027**.
+I'm a **Data & AI Consultant at [Thorogood Associates](https://www.thorogood.com/)**, where we build data and AI solutions for enterprise clients: data pipelines and ingestion frameworks, analytics models, and AI/LLM-powered tools and insight platforms.
+
+I graduated from **Vellore Institute of Technology, India** with a B.Tech in Computer Science and Engineering (CGPA 9.17/10). As an undergraduate I published two IEEE papers with my professors and interned at **Bosch Global Software Technologies** and **TVS Electronics**.
 
 ### Experience
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
-  <img src="assets/experience-light.svg" width="100%" alt="Experience timeline: Data & AI Consultant at Thorogood (Jul 2025–present, Passion Award Nov 2026, Star Awards Aug and Oct 2025 and Mar 2026; intern Dec 2024–Jun 2025, Star Award May 2025); Product Development Intern at TVS Electronics (2024); Digital Twin Intern at Bosch Global Software Technologies (2023); B.Tech Computer Science, VIT Chennai (2021–2025, CGPA 9.17/10).">
+  <img src="assets/experience-light.svg" width="100%" alt="Experience: Data & AI Consultant, Thorogood Associates (Jul 2025 – present); Data & AI Consultant Intern, Thorogood Associates (Dec 2024 – Jun 2025); Product Development Intern, TVS Electronics (Jan – Jul 2024); Digital Twin Intern, Bosch Global Software Technologies (Oct – Dec 2023).">
+</picture>
+
+### Academic history
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/academic-dark.svg">
+  <img src="assets/academic-light.svg" width="100%" alt="Academic history: B.Tech in Computer Science and Engineering, Vellore Institute of Technology, Chennai (2021 – 2025, CGPA 9.17/10); AISSCE (CBSE), Science, Padma Seshadri Bala Bhavan, Chennai (2013 – 2021).">
 </picture>
 
 ### Publications
 
-**Enhancing Movie Recommendations: A Comparative Study of Filtering Techniques**<br>
-**Srinivasan Arindham**, Narayanan Anirudh, Christopher Colombus C<br>
-<sub>IEEE · 3rd International Conference on Sustainable Computing and Smart Systems (ICSCSS 2025) · [DOI 10.1109/ICSCSS64956.2025.11501030](https://doi.org/10.1109/ICSCSS64956.2025.11501030)</sub>
-
-**Comparative Analysis of the Black-winged Kite Algorithm (BWKA) with Ant Lion Optimizer and Grey Wolf Optimizer using Benchmark Functions for Global Optimization**<br>
-Narayanan Ganesh, Aravind Shankar R, **Srinivasan Arindham**, Arvind Venkat Ramanan<br>
-<sub>IEEE · AI-Driven Smart Healthcare for Society 5.0 (2025), pp. 131–136 · [DOI 10.1109/IEEECONF64992.2025.10962946](https://doi.org/10.1109/IEEECONF64992.2025.10962946)</sub>
-
-**Improving Modern Warfare using Autonomous Manoeuvring of Combat Vehicles**<br>
-<sub>International Conference on E-Mobility (ICEM 2024, ESTCON 2024) · accepted</sub>
-
-<sub>Full list on [Google Scholar](https://scholar.google.com/citations?user=fdA72MQAAAAJ&hl=en).</sub>
+<p>
+  <a href="https://doi.org/10.1109/ICSCSS64956.2025.11501030"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-recsys-dark.svg"><img src="assets/pub-recsys-light.svg" width="49%" alt="Enhancing Movie Recommendations: A Comparative Study of Filtering Techniques. IEEE ICSCSS 2025."></picture></a>
+  <a href="https://doi.org/10.1109/IEEECONF64992.2025.10962946"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-bwka-dark.svg"><img src="assets/pub-bwka-light.svg" width="49%" alt="Comparative Analysis of the Black-winged Kite Algorithm with Ant Lion and Grey Wolf Optimizers. IEEE AI-Driven Smart Healthcare for Society 5.0, 2025."></picture></a>
+</p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-icem-dark.svg"><img src="assets/pub-icem-light.svg" width="49%" alt="Improving Modern Warfare using Autonomous Manoeuvring of Combat Vehicles. ICEM 2024 (ESTCON 2024), accepted."></picture>
+  <a href="https://scholar.google.com/citations?user=fdA72MQAAAAJ&hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-scholar-dark.svg"><img src="assets/pub-scholar-light.svg" width="49%" alt="Google Scholar profile: all publications and citations."></picture></a>
+</p>
 
 ### Selected work
 
@@ -50,25 +55,14 @@ Narayanan Ganesh, Aravind Shankar R, **Srinivasan Arindham**, Arvind Venkat Rama
 
 ### Certifications & recognition
 
-<picture>
+<a href="https://www.linkedin.com/in/arindhamsrinivasan/details/certifications/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg">
-  <img src="assets/recognition-light.svg" width="100%" alt="Certifications and recognition: Passion Award, Thorogood (Nov 2026); four Star Awards, Thorogood (May, Aug, Oct 2025, Mar 2026); Databricks Certified Generative AI Engineer Associate (2025); Microsoft Certified: Azure AI Fundamentals (2023); Microsoft Learn Student Ambassador, Alpha (2023–24); HackerRank SQL (Advanced) (2023).">
-</picture>
-
-### Focus
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg">
-  <img src="assets/focus-light.svg" width="100%" alt="Focus areas: 01 Agentic LLM systems. 02 Reliable AI and evaluation. 03 Data systems for decisions.">
-</picture>
+  <img src="assets/recognition-light.svg" width="100%" alt="Certifications and recognition: Databricks Certified Generative AI Engineer Associate (2025); Microsoft Azure AI Fundamentals (2023); HackerRank SQL (Advanced) (2023); Cisco Introduction to Packet Tracer (2023); Thorogood Passion Award 2026 and Star Award 2025, 2026; Microsoft Learn Student Ambassador, Alpha (2023–24). Links to LinkedIn certifications.">
+</picture></a>
 
 ### Tech stack
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/techstack-dark.svg">
-  <img src="assets/techstack-light.svg" width="100%" alt="Tech stack — AI and LLM systems: generative AI and LLMs, agentic workflows, RAG and vector search, Databricks, PyTorch, scikit-learn, recommender systems, homomorphic encryption. Data, cloud and analytics: Microsoft Azure, Azure Data Factory, Azure SQL, Power BI and DAX, MySQL, Jupyter, Git, networking. Languages: Python, SQL, C/C++, Java, Kotlin, JavaScript, Dart, HTML/CSS. Product and UI engineering: React, Angular, Flutter, Android, Node.js, Flask, FastAPI, Figma.">
+  <img src="assets/techstack-light.svg" width="100%" alt="Tech stack — AI and LLM systems: Generative AI, LLMs, Agentic AI, RAG and vector search, PyTorch, scikit-learn, recommender systems, Microsoft SEAL. Data, cloud and analytics: Databricks, Microsoft Azure, Azure Data Factory, Azure SQL, Power BI and DAX, MySQL, Jupyter, Git. Web and app development: React, Angular, Node.js, Flask, FastAPI, Flutter, Android, Figma. Languages: Python, SQL, C/C++, Java, Kotlin, JavaScript, Dart, HTML/CSS.">
 </picture>
-
-<br>
-
-<sub>Bengaluru, India · Open to research collaborations in LLM systems and reliable AI · arinsrini28@gmail.com</sub>
