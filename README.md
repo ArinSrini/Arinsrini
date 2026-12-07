@@ -36,6 +36,13 @@ I graduated from **Vellore Institute of Technology, India** with a B.Tech in Com
 ### Selected Work
 
 <p>
+  <a href="https://github.com/ArinSrini/SmartCine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-smartcine-dark.svg"><img src="assets/card-smartcine-light.svg" width="49%" alt="SmartCine: conversational movie recommender for Indian and world cinema, based on the IEEE ICSCSS 2025 paper"></picture></a>
+  <a href="https://github.com/ArinSrini/BWKA-ALO-GWO-Comparative-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bwka-dark.svg"><img src="assets/card-bwka-light.svg" width="49%" alt="BWKA vs ALO vs GWO: reproducible comparison of nature-inspired optimizers, IEEE 2025"></picture></a>
+<br>
+  <a href="https://arinsrini.github.io/SmartCine/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bar-smartcine-live-dark.svg"><img src="assets/bar-smartcine-live-light.svg" width="49%" alt="Live Website: arinsrini.github.io/SmartCine"></picture></a>
+  <a href="https://doi.org/10.1109/IEEECONF64992.2025.10962946"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bar-bwka-paper-dark.svg"><img src="assets/bar-bwka-paper-light.svg" width="49%" alt="Read the Paper: DOI 10.1109/IEEECONF64992.2025.10962946"></picture></a>
+</p>
+<p>
   <a href="https://github.com/ArinSrini/Voice-Scrambler-for-Secure-Communication"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-voice-dark.svg"><img src="assets/card-voice-light.svg" width="49%" alt="Voice Scrambler — end-to-end encrypted voice with BFV homomorphic encryption; an untrusted relay can amplify and mix calls it cannot hear."></picture></a>
   <a href="https://github.com/ArinSrini/High-Quality-Image-Restoration-Following-Human-Instructions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-instructir-dark.svg"><img src="assets/card-instructir-light.svg" width="49%" alt="Instruction-Guided Image Restoration — reproduction and stress-test of InstructIR (ECCV 2024) on our own photos."></picture></a>
 </p>
