@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="236" viewBox="0 0 490 236" role="img" aria-label="SmartCine: Conversational movie recommender for Indian and world cinema: hybrid collaborative filtering, semantic and plot search, and DPP re-ranking. Live as a web app.">
-<title>SmartCine: Conversational movie recommender for Indian and world cinema: hybrid collaborative filtering, semantic and plot search, and DPP re-ranking. Live as a web app.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="236" viewBox="0 0 320 236" role="img" aria-label="SmartCine: Conversational movie recommender for Indian and world cinema: hybrid collaborative filtering, semantic and plot search, and DPP re-ranking. Live as a web app. (view repository)">
+<title>SmartCine: Conversational movie recommender for Indian and world cinema: hybrid collaborative filtering, semantic and plot search, and DPP re-ranking. Live as a web app. (view repository)</title>
 <style>
   .sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif}
   .mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
@@ -22,6 +22,9 @@
 <rect x="0.5" y="0.5" width="489" height="235" rx="14" fill="url(#bgg)" stroke="#D8DEE4"/>
 <rect x="28" y="0" width="40" height="3" rx="1.5" fill="url(#accg)"/>
 <text x="28" y="40" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">RESEARCH · IEEE ICSCSS 2025</text>
+<circle class="ring" cx="416" cy="36" r="6" fill="none" stroke="#0E9384" stroke-width="1"/>
+<circle cx="416" cy="36" r="3" fill="url(#accg)"/>
+<text x="462" y="40" text-anchor="end" class="mono" font-size="11" letter-spacing="1.2" fill="#2F5FD0">LIVE</text>
 <text x="28" y="72" class="sans" font-size="20" font-weight="600" fill="#1F2328">SmartCine</text>
 <text x="28" y="93" class="sans" font-size="13.5" fill="#59636E">Conversational movie recommender for Indian and world</text>
 <text x="28" y="114" class="sans" font-size="13.5" fill="#59636E">cinema: hybrid collaborative filtering, semantic and plot search,</text>
@@ -29,8 +32,10 @@
 <rect x="28" y="166" width="60.3" height="23" rx="11.5" fill="#F6F8FA" stroke="#C9D1D9"/><text x="38" y="181.5" class="mono" font-size="11" fill="#59636E">Python</text>
 <rect x="94.25999999999999" y="166" width="53.5" height="23" rx="11.5" fill="#F6F8FA" stroke="#C9D1D9"/><text x="104.25999999999999" y="181.5" class="mono" font-size="11" fill="#59636E">Flask</text>
 <rect x="153.81" y="166" width="147.5" height="23" rx="11.5" fill="#F6F8FA" stroke="#C9D1D9"/><text x="163.81" y="181.5" class="mono" font-size="11" fill="#59636E">Recommender Systems</text>
-<rect x="307.3" y="166" width="40.1" height="23" rx="11.5" fill="#F6F8FA" stroke="#C9D1D9"/><text x="317.3" y="181.5" class="mono" font-size="11" fill="#59636E">NLP</text>
 <line x1="28" y1="202" x2="462" y2="202" stroke="#D8DEE4"/>
 <text x="28" y="222" class="sans" font-size="12.5" fill="#59636E">View Repository</text>
+<path d="M139.51984375 212h7v7M146.51984375 212l-8 8" stroke="#2F5FD0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<g transform="translate(332.251640625 207) scale(0.8)" fill="none" stroke="#2F5FD0" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.6" ry="8.5"/><path d="M1.5 10h17"/></g>
+<text x="356.251640625" y="222" class="sans" font-size="12.5" font-weight="600" fill="#1F2328">Live Website</text>
 <path d="M450 212h7v7M457 212l-8 8" stroke="#2F5FD0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
 </svg>
