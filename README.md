@@ -1,9 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Arindham Srinivasan — Data & AI Consultant at Thorogood, Bengaluru. Building intelligent systems that turn complex data into reliable decisions.">
+  <img src="assets/header-light.svg" width="100%" alt="Arindham Srinivasan — Data & AI Consultant at Thorogood Associates. Building intelligent systems that turn complex data into reliable decisions.">
 </picture>
 
 <p>
+  <a href="https://arinsrini.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-website-dark.svg"><img src="assets/pill-website-light.svg" height="34" alt="Website"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/arindhamsrinivasan/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-linkedin-dark.svg"><img src="assets/pill-linkedin-light.svg" height="34" alt="LinkedIn"></picture></a>&nbsp;
   <a href="https://scholar.google.com/citations?user=fdA72MQAAAAJ&hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-scholar-dark.svg"><img src="assets/pill-scholar-light.svg" height="34" alt="Google Scholar"></picture></a>&nbsp;
   <a href="mailto:arinsrini28@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-email-dark.svg"><img src="assets/pill-email-light.svg" height="34" alt="Email"></picture></a>
