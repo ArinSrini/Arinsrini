@@ -30,8 +30,8 @@ I graduated from **Vellore Institute of Technology, India** with a B.Tech in Com
 
 ### Publications
 
-<p><a href="https://doi.org/10.1109/ICSCSS64956.2025.11501030"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-recsys-dark.svg"><img src="assets/pub-recsys-light.svg" width="100%" alt="Enhancing Movie Recommendations: A Comparative Study of Filtering Techniques. Srinivasan Arindham, Narayanan Anirudh, Dr. Christopher Colombus C. IEEE ICSCSS 2025."></picture></a></p>
-<p><a href="https://doi.org/10.1109/IEEECONF64992.2025.10962946"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-bwka-dark.svg"><img src="assets/pub-bwka-light.svg" width="100%" alt="Comparative Analysis of the Black-winged Kite Algorithm (BWKA) with Ant Lion Optimizer and Grey Wolf Optimizer using Benchmark Functions for Global Optimization. Dr. Narayanan Ganesh, Aravind Shankar R, Srinivasan Arindham, Arvind Venkat Ramanan. IEEE AI-Driven Smart Healthcare for Society 5.0, 2025."></picture></a></p>
+<p><a href="https://doi.org/10.1109/ICSCSS64956.2025.11501030"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-recsys-dark.svg"><img src="assets/pub-recsys-light.svg" width="100%" alt="Enhancing Movie Recommendations: A Comparative Study of Filtering Techniques. Srinivasan Arindham, Narayanan Anirudh, Christopher Colombus C. IEEE ICSCSS 2025."></picture></a></p>
+<p><a href="https://doi.org/10.1109/IEEECONF64992.2025.10962946"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-bwka-dark.svg"><img src="assets/pub-bwka-light.svg" width="100%" alt="Comparative Analysis of the Black-winged Kite Algorithm (BWKA) with Ant Lion Optimizer and Grey Wolf Optimizer using Benchmark Functions for Global Optimization. Narayanan Ganesh, Aravind Shankar R, Srinivasan Arindham, Arvind Venkat Ramanan. IEEE AI-Driven Smart Healthcare for Society 5.0, 2025."></picture></a></p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pub-icem-dark.svg"><img src="assets/pub-icem-light.svg" width="100%" alt="Improving Modern Warfare using Autonomous Manoeuvring of Combat Vehicles. International Conference on E-Mobility (ICEM 2024, ESTCON 2024), accepted."></picture></p>
 
 ### Selected Work
@@ -41,11 +41,11 @@ I graduated from **Vellore Institute of Technology, India** with a B.Tech in Com
   <a href="https://github.com/ArinSrini/BWKA-ALO-GWO-Comparative-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bwka-dark.svg"><img src="assets/card-bwka-light.svg" width="49%" alt="BWKA vs ALO vs GWO: reproducible comparison of nature-inspired optimizers, IEEE 2025"></picture></a>
 </p>
 <p>
+  <a href="https://github.com/ArinSrini/Remote-Bites"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-remotebites-dark.svg"><img src="assets/card-remotebites-light.svg" width="49%" alt="Remote Bites: queue-less campus food ordering with diner and kitchen apps, built for VIT Chennai"></picture></a>
   <a href="https://github.com/ArinSrini/Voice-Scrambler-for-Secure-Communication"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-voice-dark.svg"><img src="assets/card-voice-light.svg" width="49%" alt="Voice Scrambler — end-to-end encrypted voice with BFV homomorphic encryption; an untrusted relay can amplify and mix calls it cannot hear."></picture></a>
-  <a href="https://github.com/ArinSrini/High-Quality-Image-Restoration-Following-Human-Instructions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-instructir-dark.svg"><img src="assets/card-instructir-light.svg" width="49%" alt="Instruction-Guided Image Restoration — reproduction and stress-test of InstructIR (ECCV 2024) on our own photos."></picture></a>
 </p>
 <p>
-  <a href="https://github.com/Navi2329/STREET-DOMINATORS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-street-dark.svg"><img src="assets/card-street-light.svg" width="49%" alt="Street Dominators — two-player PyGame fighting game, Bay Area Hacks 2023 team project."></picture></a>
+  <a href="https://github.com/ArinSrini/High-Quality-Image-Restoration-Following-Human-Instructions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-instructir-dark.svg"><img src="assets/card-instructir-light.svg" width="49%" alt="Instruction-Guided Image Restoration — reproduction and stress-test of InstructIR (ECCV 2024) on our own photos."></picture></a>
   <a href="https://github.com/shriman-007/Blockchain-based-certificate-validation-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-blockchain-dark.svg"><img src="assets/card-blockchain-light.svg" width="49%" alt="Certificate Validation on Ethereum — blockchain-based solution for generating and verifying digital certificates."></picture></a>
 </p>
 
